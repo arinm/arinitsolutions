@@ -1,0 +1,56 @@
+---
+title: "Parcurso: Mileage Logs for Romanian Businesses"
+client: "Our own product"
+excerpt: "A mobile app and web dashboard that turn trips and fuel receipts into the vehicle log Romanian companies keep for their accountant. Designed, built and run by us."
+discipline: "mobile"
+tags: ["React Native", "Expo", "Next.js", "Supabase", "Gemini"]
+featured: false
+metrics:
+  - value: "3"
+    label: "Platforms"
+    context: "iPhone, Android, web"
+  - value: "1,000+"
+    label: "Automated tests"
+    context: "App and website"
+  - value: "100/100"
+    label: "Lighthouse SEO"
+    context: "Pages measured at launch"
+stack:
+  - category: "Mobile"
+    technologies: ["React Native", "Expo", "TypeScript", "MapLibre"]
+  - category: "Web"
+    technologies: ["Next.js 16", "React", "Tailwind CSS", "Vercel"]
+  - category: "Backend"
+    technologies: ["Supabase", "PostgreSQL", "Edge Functions", "Gemini", "Resend"]
+  - category: "Billing"
+    technologies: ["App Store", "Google Play", "RevenueCat"]
+learnings:
+  - title: "Start from the document people already have"
+    body: "Drivers rarely remember every trip, but they do keep the fuel receipt. Reading the receipt first leaves much less to type."
+  - title: "Give the useful part away"
+    body: "The website offers the blank templates in Word, Excel and PDF, with no e-mail address required. Someone who only needs one sheet should be able to get it and leave."
+---
+
+## The challenge
+
+A Romanian company that deducts 100% of its car expenses needs to show that the car is used only for business. The usual proof is the [foaie de parcurs](https://parcurso.ro/foaie-de-parcurs), a log with the vehicle, the route, the purpose of each trip, the kilometres and the fuel consumption norm.
+
+Most small companies keep it in a spreadsheet or on paper, often filled in at the end of the month from memory and a pile of receipts.
+
+## What we built
+
+[Parcurso](https://parcurso.ro) is an app for iPhone and Android, with a web dashboard on the same account.
+
+- Fuel receipts are photographed, and the station, litres, amount and date are read automatically
+- Trips are added by hand, by GPS or by dictation, and distances are calculated from the route
+- The finished log comes out as a PDF and can go straight to the accountant by e-mail
+- A monthly summary compares the fuel that should have been used with the fuel on the receipts
+- Reminders arrive before the inspection and insurance dates of each vehicle
+
+## Free tools on the website
+
+The site also works without the app. It has [templates to download](https://parcurso.ro/model-foaie-de-parcurs), an online generator, two fuel calculators, and guides written from the official tax texts, with the legal article linked where it matters.
+
+## Where it is now
+
+Parcurso is live on the [App Store](https://apps.apple.com/ro/app/parcurso/id6761183326) and [Google Play](https://play.google.com/store/apps/details?id=com.foideparcurs.app). We design it, build it, run it and answer the support e-mails ourselves.

@@ -19,6 +19,7 @@ const footerColumns = [
       { label: "Approach", href: "/approach" },
       { label: "Insights", href: "/insights" },
       { label: "Contact", href: "/contact" },
+      { label: "Parcurso, our app", href: "https://parcurso.ro", external: true },
     ],
   },
   {

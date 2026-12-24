@@ -70,7 +70,7 @@ export default async function CaseStudyPage({ params }: Props) {
       {/* Body */}
       <section className="py-24 md:py-32">
         <Container className="max-w-[680px]">
-          <article className="prose prose-invert prose-neutral max-w-none [&>h2]:text-3xl [&>h2]:font-bold [&>h2]:text-neutral-50 [&>h2]:mt-14 [&>h2]:mb-5 [&>h3]:text-xl [&>h3]:font-semibold [&>h3]:text-neutral-50 [&>h3]:mt-10 [&>h3]:mb-3 [&>p]:text-neutral-400 [&>p]:leading-relaxed [&>p]:mb-5 [&>ul]:space-y-2 [&>ul>li]:text-neutral-400 [&>ul>li]:pl-1 [&>blockquote]:border-l-4 [&>blockquote]:border-accent-500 [&>blockquote]:pl-4 [&>blockquote]:italic [&>blockquote]:text-neutral-400">
+          <article className="prose prose-invert prose-neutral max-w-none [&>h2]:text-3xl [&>h2]:font-bold [&>h2]:text-neutral-50 [&>h2]:mt-14 [&>h2]:mb-5 [&>h3]:text-xl [&>h3]:font-semibold [&>h3]:text-neutral-50 [&>h3]:mt-10 [&>h3]:mb-3 [&>p]:text-neutral-400 [&>p]:leading-relaxed [&>p]:mb-5 [&>ul]:space-y-2 [&>ul>li]:text-neutral-400 [&>ul>li]:pl-1 [&>blockquote]:border-l-4 [&>blockquote]:border-accent-500 [&>blockquote]:pl-4 [&>blockquote]:italic [&>blockquote]:text-neutral-400 [&_a]:text-accent-400 [&_a]:underline [&_a]:underline-offset-4 [&_a:hover]:text-accent-300">
             <MDXRemote source={post.content} />
           </article>
         </Container>
